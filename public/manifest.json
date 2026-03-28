@@ -1,0 +1,19 @@
+{
+  "name": "Nari - Privacy-First Cycle Tracker",
+  "short_name": "Nari",
+  "description": "A privacy-first, local-only menstrual cycle tracker. Your data never leaves your device.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdfcfb",
+  "theme_color": "#d96d52",
+  "orientation": "portrait",
+  "categories": ["health", "lifestyle"],
+  "icons": [
+    {
+      "src": "/nari-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
