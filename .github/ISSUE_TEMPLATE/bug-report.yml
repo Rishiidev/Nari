@@ -1,0 +1,48 @@
+name: Bug Report
+description: Something isn't working right
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. All data stays local — no logs to check on our end, so a detailed report really helps.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly.
+      placeholder: "e.g. After logging a period end, the calendar still shows it as active"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How do we reproduce it?
+      placeholder: |
+        1. Open the app
+        2. Log a period start
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser / Platform
+      options:
+        - Chrome (Android)
+        - Chrome (Desktop)
+        - Safari (iOS)
+        - Safari (macOS)
+        - Firefox
+        - Edge
+        - Installed PWA
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
