@@ -11,6 +11,8 @@
 
 *Works in any browser · Installable as a PWA · Fully offline*
 
+![Nari Social Preview](assets/social-preview.svg)
+
 </div>
 
 > Nari is a menstrual cycle tracker that stores everything in your browser's IndexedDB. No account. No cloud. No tracking. Your cycle data stays on your device forever — including a Decoy Mode that shows fake data if someone forces you to unlock the app.
